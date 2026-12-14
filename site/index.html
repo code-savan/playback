@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Playback: a free video player for the Mac that plays everything</title>
+  <meta name="description" content="A native Mac video player that opens every file: MKV, MP4, WebM, AVI, HEVC, AV1. Subtitles in any language. Free and open source, for macOS 12 and later.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Playback: a free video player for the Mac">
+  <meta property="og:description" content="A native Mac player that opens every file. Free and open source.">
+  <meta property="og:image" content="media/film/og.jpg">
+  <link rel="icon" href="img/icon-64.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="img/icon-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100,400;100,500;125,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="aurora" aria-hidden="true">
+    <span class="glow glow--a"></span>
+    <span class="glow glow--b"></span>
+    <span class="glow glow--c"></span>
+    <span class="glow glow--pointer"></span>
+  </div>
+
+  <header class="nav">
+    <div class="nav__bar">
+      <a class="brand" href="#top" aria-label="Playback, back to top">
+        <img src="img/icon-64.png" width="28" height="28" alt="">
+        <span>Playback</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#formats">Formats</a>
+        <a href="#subtitles">Subtitles</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/code-savan/playback">GitHub</a>
+      </nav>
+      <a class="btn btn--primary btn--small" href="#download">Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero__text">
+        <h1><span class="rise">Every video.</span> <span class="rise rise--2">Played beautifully.</span></h1>
+        <p class="lead rise rise--3">A native Mac player that opens every file. Free and open source.</p>
+        <div class="actions rise rise--4">
+          <a class="btn btn--primary btn--glow" href="#download">Download for Mac</a>
+          <a class="btn btn--quiet" href="https://github.com/code-savan/playback">View on GitHub</a>
+        </div>
+        <p class="meta rise rise--4">macOS 12 Monterey or later. Apple silicon and Intel.</p>
+      </div>
+      <div class="container stage" data-stage>
+        <div class="stage__tilt" data-tilt>
+          <div class="stage__halo" aria-hidden="true"></div>
+          <figure class="window">
+            <video class="window__video" autoplay muted loop playsinline preload="auto" poster="media/film/hero.jpg" width="1920" height="960" aria-label="Playback reopening an episode mid-scene: a small pill says it is continuing, the controls show, then fade as the scene plays">
+              <source src="media/film/hero.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <p class="chip chip--a" aria-hidden="true">HEVC 10-bit in an MKV</p>
+          <p class="chip chip--b" aria-hidden="true">38 subtitle tracks</p>
+          <p class="chip chip--c" aria-hidden="true">Picked up at 35:38</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="formats" id="formats" aria-labelledby="formats-head">
+      <div class="container formats__head reveal">
+        <h2 id="formats-head">Opens the file you have.</h2>
+        <p class="lead">Two engines inside. Apple’s own for MP4 and MOV, mpv for everything else. Playback picks; you press play.</p>
+      </div>
+      <div class="marquee" role="list" aria-label="Formats Playback opens">
+        <div class="marquee__row">
+          <div class="marquee__track">
+            <span role="listitem">MKV</span><span role="listitem">MP4</span><span role="listitem">MOV</span><span role="listitem">WebM</span><span role="listitem">AVI</span><span role="listitem">HEVC</span><span role="listitem">AV1</span><span role="listitem">VP9</span>
+          </div>
+          <div class="marquee__track" aria-hidden="true">
+            <span>MKV</span><span>MP4</span><span>MOV</span><span>WebM</span><span>AVI</span><span>HEVC</span><span>AV1</span><span>VP9</span>
+          </div>
+        </div>
+        <div class="marquee__row marquee__row--back">
+          <div class="marquee__track">
+            <span role="listitem">ProRes</span><span role="listitem">H.264</span><span role="listitem">DTS</span><span role="listitem">AC3</span><span role="listitem">FLAC</span><span role="listitem">AAC</span><span role="listitem">Opus</span><span role="listitem">HDR10</span><span role="listitem">HLG</span>
+          </div>
+          <div class="marquee__track" aria-hidden="true">
+            <span>ProRes</span><span>H.264</span><span>DTS</span><span>AC3</span><span>FLAC</span><span>AAC</span><span>Opus</span><span>HDR10</span><span>HLG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subs" id="subtitles" aria-labelledby="subs-head">
+      <div class="container">
+        <div class="subs__head reveal">
+          <h2 id="subs-head">Subtitles in any language.</h2>
+          <p class="lead">Pick one. The same line from the same scene, in the subtitle tracks that came inside the file.</p>
+        </div>
+        <div class="subs__grid">
+          <figure class="frame reveal">
+            <img src="media/film/scene.jpg" width="1920" height="960" alt="A mother and daughter at a sewing table under a warm lamp, playing in Playback" loading="lazy">
+            <p class="subline" data-subline lang="en">Your clothes are beautiful.<br>And so are you.</p>
+          </figure>
+          <div class="langs reveal" role="group" aria-label="Subtitle language" data-langs>
+            <button type="button" class="lang" aria-pressed="true" lang="en" data-text="Your clothes are beautiful.|And so are you.">English</button>
+            <button type="button" class="lang" aria-pressed="false" lang="fr" data-text="Tes vêtements sont beaux,|et toi aussi.">Français</button>
+            <button type="button" class="lang" aria-pressed="false" lang="es" data-text="Tu ropa es preciosa,|igual que tú.">Español</button>
+            <button type="button" class="lang" aria-pressed="false" lang="de" data-text="Deine Kleider sind schön,|und du auch.">Deutsch</button>
+            <button type="button" class="lang" aria-pressed="false" lang="pt" data-text="As tuas roupas são lindas|e tu também.">Português</button>
+            <button type="button" class="lang" aria-pressed="false" lang="it" data-text="I tuoi vestiti sono bellissimi,|come te.">Italiano</button>
+            <button type="button" class="lang" aria-pressed="false" lang="tr" data-text="Giysilerin çok güzel,|sen de öylesin.">Türkçe</button>
+            <button type="button" class="lang" aria-pressed="false" lang="id" data-text="Baju buatanmu cantik,|kau juga.">Indonesia</button>
+            <button type="button" class="lang" aria-pressed="false" lang="hi" data-text="तुम्हारे कपड़े सुंदर हैं|और तुम भी।">हिन्दी</button>
+            <button type="button" class="lang" aria-pressed="false" lang="ar" dir="rtl" data-text="ملابسك جميلة،|وأنت كذلك.">العربية</button>
+            <button type="button" class="lang" aria-pressed="false" lang="ja" data-text="服もあなたもステキよ">日本語</button>
+            <button type="button" class="lang" aria-pressed="false" lang="ko" data-text="네 옷은 정말 예뻐,|너도 예쁘고">한국어</button>
+            <button type="button" class="lang" aria-pressed="false" lang="zh" data-text="你的衣服很漂亮|你也很漂亮">中文</button>
+          </div>
+        </div>
+        <div class="subs__more">
+          <article class="card spot reveal">
+            <h3>Find Subtitles Online</h3>
+            <p>Nothing in the file? One click gets subtitles for what you are watching, downloads them and turns them on.</p>
+          </article>
+          <article class="card spot reveal">
+            <h3>Generate Subtitles</h3>
+            <p><span class="tag">Coming soon</span> On macOS 26, Playback writes them for any video with Apple’s on-device speech. Nothing leaves your Mac.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-head">
+      <div class="container">
+        <h2 id="features-head" class="reveal">The small things, done right.</h2>
+        <div class="bento">
+          <article class="card spot tile tile--resume reveal">
+            <div class="tile__media">
+              <video autoplay muted loop playsinline preload="none" poster="media/film/resume.jpg" width="1280" height="640" aria-label="An episode reopening mid-scene, with a Continuing from pill at the top right">
+                <source src="media/film/resume.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="tile__text">
+              <h3>Picks up where you left off</h3>
+              <p>A small pill, and it is already playing.</p>
+            </div>
+          </article>
+          <article class="card spot tile tile--upnext reveal">
+            <div class="tile__media">
+              <img src="media/film/upnext.jpg" width="1050" height="570" alt="The player's episode bar reading S1:E1, 1440p, 1 of 2, with the next-episode button beside play" loading="lazy">
+            </div>
+            <div class="tile__text">
+              <h3>Series play in order</h3>
+              <p>It knows which episode this is and lines up the next one.</p>
+            </div>
+          </article>
+          <article class="card spot tile tile--volume reveal">
+            <p class="fig"><span data-count="300">300</span><span class="fig__unit">%</span></p>
+            <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="tile__text">
+              <h3>Volume boost</h3>
+              <p>For quiet films and small laptop speakers.</p>
+            </div>
+          </article>
+          <article class="card spot tile tile--keys reveal">
+            <div class="tile__text">
+              <h3>Keyboard first</h3>
+              <p class="keys__say" data-keys-say>Space plays and pauses.</p>
+            </div>
+            <ul class="keys" data-keys aria-label="Shortcuts">
+              <li><button type="button" class="key key--wide" data-key=" " data-say="Space plays and pauses.">Space</button></li>
+              <li><button type="button" class="key" data-say="Left and right jump ten seconds." aria-label="Left arrow" data-key="ArrowLeft"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11 4 6 9l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+              <li><button type="button" class="key" data-say="Left and right jump ten seconds." aria-label="Right arrow" data-key="ArrowRight"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m7 4 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></li>
+              <li><button type="button" class="key" data-key="f" data-say="F goes full screen.">F</button></li>
+              <li><button type="button" class="key" data-key="p" data-say="P pops out Picture in Picture.">P</button></li>
+              <li><button type="button" class="key" data-key="m" data-say="M mutes.">M</button></li>
+              <li><button type="button" class="key" data-say="Square brackets nudge the subtitles earlier or later." aria-label="Left square bracket" data-key="[">[</button></li>
+              <li><button type="button" class="key" data-say="Square brackets nudge the subtitles earlier or later." aria-label="Right square bracket" data-key="]">]</button></li>
+            </ul>
+          </article>
+          <article class="card spot tile tile--quiet reveal">
+            <div class="tile__media">
+              <img src="media/film/quiet.jpg" width="1920" height="960" alt="A full frame of the episode with no controls over it" loading="lazy">
+            </div>
+            <div class="tile__text">
+              <h3>Nothing in the way</h3>
+              <p>A borderless window whose controls fade once the scene starts. Picture in Picture when you need the rest of the screen.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="picture" id="picture" aria-labelledby="picture-head">
+      <div class="container picture__grid">
+        <div class="reveal">
+          <h2 id="picture-head">Measured against VLC.</h2>
+          <p class="lead">Played side by side with VLC, on the same files and the same screen.</p>
+        </div>
+        <dl class="rows">
+          <div class="row reveal"><dt>Brightness</dt><dd>The same as VLC.</dd></div>
+          <div class="row reveal"><dt>Colour</dt><dd>Truer to the file.</dd></div>
+          <div class="row reveal"><dt>HDR</dt><dd>HDR10 and HLG at full brightness on HDR screens, tone-mapped on the rest.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="numbers" aria-label="Playback in numbers">
+      <div class="container numbers__grid">
+        <div class="stat reveal"><p class="stat__n"><span data-count="38">38</span></p><p>subtitle tracks in the episode on this page, every one ready</p></div>
+        <div class="stat reveal"><p class="stat__n"><span data-count="300">300</span>%</p><p>volume, for when the film is quiet</p></div>
+        <div class="stat reveal"><p class="stat__n"><span data-count="2">2</span></p><p>playback engines, picked for you</p></div>
+        <div class="stat reveal"><p class="stat__n">$<span data-count="0" data-from="20">0</span></p><p>no account and no subscription</p></div>
+      </div>
+    </section>
+
+    <section class="finale" id="download" aria-labelledby="download-head">
+      <div class="container finale__inner reveal">
+        <div class="finale__icon">
+          <span class="finale__ring" aria-hidden="true"></span>
+          <span class="finale__ring finale__ring--2" aria-hidden="true"></span>
+          <img src="img/icon-256.png" width="120" height="120" alt="The Playback icon: an amber wave on a black tile">
+        </div>
+        <h2 id="download-head">Free. For good.</h2>
+        <p class="lead">No account and no subscription. The code is open for anyone to read.</p>
+        <div class="actions">
+          <a class="btn btn--primary btn--glow" href="#download">Download for Mac</a>
+          <a class="btn btn--quiet" href="https://github.com/code-savan/playback">Source on GitHub</a>
+        </div>
+        <p class="meta">macOS 12 Monterey or later, on Apple silicon and Intel Macs.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container">
+      <p class="foot__mark" aria-hidden="true">Playback</p>
+      <div class="foot__row">
+        <nav class="foot__links" aria-label="Project">
+          <a href="https://github.com/code-savan/playback">GitHub</a>
+          <a href="https://github.com/code-savan/playback/releases">Releases</a>
+          <a href="https://github.com/code-savan/playback/issues">Report a problem</a>
+          <a href="https://github.com/code-savan/playback/blob/main/LICENSE">Licence</a>
+        </nav>
+        <p class="foot__legal">Free software under the GPL-3.0. Screens show Playback playing an episode of Carrie, which belongs to its owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

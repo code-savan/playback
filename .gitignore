@@ -1,5 +1,15 @@
 .DS_Store
 build/
+.build/
 DerivedData/
 *.xcuserstate
 xcuserdata/
+.swiftpm/
+TestMedia/
+
+# API keys, added to the app at build time; never committed
+Support/Secrets.plist
+
+# Film clips (copyrighted, local only) and preview screenshots
+site/media/film/
+site/_screens/
